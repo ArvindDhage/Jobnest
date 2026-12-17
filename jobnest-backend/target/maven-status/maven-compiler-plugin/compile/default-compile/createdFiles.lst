@@ -1,0 +1,9 @@
+com\jobnest\entity\Company.class
+com\jobnest\entity\Candidate.class
+com\jobnest\entity\JobType.class
+com\jobnest\entity\Job.class
+com\jobnest\utils\HibernateUtils.class
+com\jobnest\entity\JobStatus.class
+com\jobnest\entity\Role.class
+com\jobnest\entity\BaseEntity.class
+com\jobnest\entity\LoginDetails.class

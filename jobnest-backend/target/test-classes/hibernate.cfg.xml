@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+  <!DOCTYPE hibernate-configuration PUBLIC
+    "-//Hibernate/Hibernate Configuration DTD//EN"
+    "http://www.hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+
+	<session-factory>
+		<property name="hibernate.connection.autocommit">false</property>
+		<property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+		<property name="hibernate.connection.password">0000</property>
+		<property name="hibernate.connection.url">jdbc:mysql://localhost:3306/Jobnest?createDatabaseIfNotExist=true&amp;useSSL=false&amp;allowPublicKeyRetrieval=true</property>
+		<property name="hibernate.connection.username">root</property>
+		<!-- <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property> -->
+		<property name="hibernate.current_session_context_class">thread</property>
+		<property name="hibernate.connection.pool_size">10</property>
+		<property name="hibernate.show_sql">true</property>
+		<property name="hibernate.hbm2ddl.auto">create</property>
+		<!-- add mapping entry to define hibernate mapping -->
+		<mapping class="com.jobnest.entity.LoginDetails" />
+		<mapping class="com.jobnest.entity.Candidate" />
+		<mapping class="com.jobnest.entity.Company"/>
+		<mapping class="com.jobnest.entity.Job"/>
+		<mapping class="com.jobnest.entity.Skill"/>
+		<mapping class="com.jobnest.entity.JobApplication"/>
+		
+		
+	</session-factory>
+</hibernate-configuration>
